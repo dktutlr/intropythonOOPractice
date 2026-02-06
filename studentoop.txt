@@ -1,0 +1,90 @@
+Student Management System (Python)
+
+================================
+PROJECT OVERVIEW
+================================
+This project is a Python-based Student Management System designed to demonstrate
+core Python programming concepts including object-oriented programming (OOP),
+data structures, and basic data validation.
+
+The program uses a Student class to store and manage student information such as
+names, email addresses, and grades. It performs operations using lists, dictionaries,
+sets, tuples, and regular expressions.
+
+================================
+FEATURES
+================================
+- Create and manage Student objects using a custom class
+- Add and store grades for each student
+- Calculate and display average grades
+- Safely retrieve student records using a dictionary
+- Identify unique grades using a set
+- Demonstrate tuple immutability
+- Perform list operations such as pop(), indexing, and length checks
+- Validate student email addresses using regular expressions
+- Count grades above a specified threshold (90)
+
+================================
+PROJECT STRUCTURE
+================================
+- Student Class
+  - Attributes:
+    - name (string)
+    - email (string)
+    - grades (list of integers)
+
+  - Methods:
+    - add_grade(): Adds a new grade to the student
+    - average_grade(): Calculates the student’s average grade
+    - display_info(): Displays student details and grades
+    - grades_tuple(): Returns grades as an immutable tuple
+
+- Main Script Logic
+  - Creates multiple Student objects
+  - Stores students in a dictionary using email as the key
+  - Uses sets to find unique grades
+  - Demonstrates tuple immutability using try/except
+  - Performs list operations on student grades
+  - Uses regular expressions for email validation
+
+================================
+TECHNOLOGIES USED
+================================
+- Python 3
+- Object-Oriented Programming (Classes & Objects)
+- Built-in Data Structures:
+  - List
+  - Dictionary
+  - Set
+  - Tuple
+- Regular Expressions (re module)
+
+================================
+HOW TO RUN THE PROJECT
+================================
+1. Make sure Python 3 is installed on your system.
+2. Save the script as a .py file (example: student_management.py).
+3. Open a terminal or command prompt.
+4. Run the script using the command:
+
+   python student_management.py
+
+5. The program will automatically display all student information and results.
+
+================================
+ERROR HANDLING
+================================
+- Safely retrieves students using dictionary .get()
+- Prevents crashes when attempting to modify immutable tuples
+- Handles empty grade lists when calculating averages
+
+================================
+LEARNING OBJECTIVES
+================================
+- Understand how to design and use Python classes
+- Practice working with Python collections
+- Learn safe data access patterns
+- Gain experience with exception handling
+- Apply regular expressions for input validation
+
+================================
